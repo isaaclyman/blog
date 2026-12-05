@@ -9,8 +9,15 @@
     <managingEditor>map[host:isaaclyman.com username:blog] (Isaac Lyman)</managingEditor>
     <webMaster>map[host:isaaclyman.com username:blog] (Isaac Lyman)</webMaster>
     <copyright>© 2026 by Isaac Lyman. No AI-generated content has ever appeared on this blog.</copyright>
-    <lastBuildDate>Mon, 21 Sep 2026 09:49:10 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:19:47 -0700</lastBuildDate>
     <atom:link href="http://isaaclyman.com/blog/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Obsessions</title>
+      <link>http://isaaclyman.com/blog/categories/obsessions/</link>
+      <pubDate>Sat, 05 Dec 2026 09:19:47 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <guid>http://isaaclyman.com/blog/categories/obsessions/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Development</title>
       <link>http://isaaclyman.com/blog/categories/development/</link>
@@ -40,13 +47,6 @@
       <description></description>
     </item>
     <item>
-      <title>Literature</title>
-      <link>http://isaaclyman.com/blog/categories/literature/</link>
-      <pubDate>Sun, 11 May 2025 11:50:49 -0600</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
-      <guid>http://isaaclyman.com/blog/categories/literature/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Bikes</title>
       <link>http://isaaclyman.com/blog/categories/bikes/</link>
       <pubDate>Mon, 28 Apr 2025 08:50:08 -0600</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
@@ -58,6 +58,13 @@
       <link>http://isaaclyman.com/blog/categories/food/</link>
       <pubDate>Sat, 08 Mar 2025 18:07:00 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
       <guid>http://isaaclyman.com/blog/categories/food/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Literature</title>
+      <link>http://isaaclyman.com/blog/categories/literature/</link>
+      <pubDate>Thu, 13 Feb 2025 17:52:19 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <guid>http://isaaclyman.com/blog/categories/literature/</guid>
       <description></description>
     </item>
     <item>

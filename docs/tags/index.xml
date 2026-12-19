@@ -9,13 +9,27 @@
     <managingEditor>map[host:isaaclyman.com username:blog] (Isaac Lyman)</managingEditor>
     <webMaster>map[host:isaaclyman.com username:blog] (Isaac Lyman)</webMaster>
     <copyright>© 2026 by Isaac Lyman. No AI-generated content has ever appeared on this blog.</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 09:19:47 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:21:27 -0700</lastBuildDate>
     <atom:link href="http://isaaclyman.com/blog/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bright-Market</title>
+      <link>http://isaaclyman.com/blog/tags/bright-market/</link>
+      <pubDate>Sat, 19 Dec 2026 13:21:27 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <guid>http://isaaclyman.com/blog/tags/bright-market/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Games</title>
       <link>http://isaaclyman.com/blog/tags/games/</link>
-      <pubDate>Sat, 05 Dec 2026 09:19:47 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <pubDate>Sat, 19 Dec 2026 13:21:27 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
       <guid>http://isaaclyman.com/blog/tags/games/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Projects</title>
+      <link>http://isaaclyman.com/blog/tags/projects/</link>
+      <pubDate>Sat, 19 Dec 2026 13:21:27 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <guid>http://isaaclyman.com/blog/tags/projects/</guid>
       <description></description>
     </item>
     <item>
@@ -79,13 +93,6 @@
       <link>http://isaaclyman.com/blog/tags/rust/</link>
       <pubDate>Fri, 13 Dec 2024 19:27:41 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
       <guid>http://isaaclyman.com/blog/tags/rust/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Projects</title>
-      <link>http://isaaclyman.com/blog/tags/projects/</link>
-      <pubDate>Mon, 16 Sep 2024 08:36:24 -0600</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
-      <guid>http://isaaclyman.com/blog/tags/projects/</guid>
       <description></description>
     </item>
     <item>

@@ -19,6 +19,7 @@ Mental Health
 ADHD
 agile
 beginners
+bright-market
 business
 code quality
 csharp

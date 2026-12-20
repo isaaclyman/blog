@@ -9,8 +9,15 @@
     <managingEditor>map[host:isaaclyman.com username:blog] (Isaac Lyman)</managingEditor>
     <webMaster>map[host:isaaclyman.com username:blog] (Isaac Lyman)</webMaster>
     <copyright>© 2026 by Isaac Lyman. No AI-generated content has ever appeared on this blog.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 13:21:27 -0700</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:42:43 -0700</lastBuildDate>
     <atom:link href="http://isaaclyman.com/blog/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The fate of generative AI</title>
+      <link>http://isaaclyman.com/blog/posts/fate-of-ai/</link>
+      <pubDate>Sun, 20 Dec 2026 13:42:43 -0700</pubDate><author>map[host:isaaclyman.com username:blog] (Isaac Lyman)</author>
+      <guid>http://isaaclyman.com/blog/posts/fate-of-ai/</guid>
+      <description>There are only three reasons why a person might delegate a task to generative AI:&#xA;They don&amp;rsquo;t like doing it. They&amp;rsquo;re not good at it. They don&amp;rsquo;t care how good or bad the result is. Since basically everyone has things they like to do, are good at, or care about doing well, there are things that each of us would never choose to delegate. You wouldn&amp;rsquo;t allow a robot to play video games or go on a ski trip in your place, for example; you enjoy those things.</description>
+    </item>
     <item>
       <title>I made another video game</title>
       <link>http://isaaclyman.com/blog/posts/bright-market/</link>
